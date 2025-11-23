@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Knack Stop View Spawning",
+  "version": "1.0.0",
+  "description": "Automatically unchecks 'edit each record with a form' and 'a details page with...' checkboxes on Knack's Add a Grid page",
+  "content_scripts": [
+    {
+      "matches": ["*://builder.knack.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
+
